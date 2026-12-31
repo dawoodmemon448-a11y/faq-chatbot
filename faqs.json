@@ -1,0 +1,10 @@
+[
+ {"question": "hello hi hey salam", "answer": "Hello! Ask me about Python, AI, GitHub or interviews."},
+ {"question": "what is python", "answer": "Python is a readable programming language widely used in AI, automation and web development."},
+ {"question": "how to start learning python", "answer": "Learn variables, conditions, loops and functions, then build small programs."},
+ {"question": "what is machine learning", "answer": "Machine learning lets computers learn patterns from data instead of following only hand-written rules."},
+ {"question": "what is artificial intelligence AI", "answer": "AI is the field of building systems that do tasks that usually need human intelligence."},
+ {"question": "what is prompt engineering", "answer": "Prompt engineering means writing clear instructions so an AI model gives useful answers."},
+ {"question": "what is github", "answer": "GitHub is a website for storing code with Git and showing your projects."},
+ {"question": "how to prepare for interview", "answer": "Practise your introduction, revise the basics and be ready to explain your own projects."}
+]
